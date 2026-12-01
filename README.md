@@ -308,9 +308,9 @@ npm run dev
 
 | Service | Address |
 |---|---|
-| Frontend | http://localhost:5174 |
-| Backend | http://localhost:5001 |
-| API Health Check | http://localhost:5001/api/health |
+| Frontend | http://localhost:5188 |
+| Backend | http://localhost:5088 |
+| API Health Check | http://localhost:5088/api/health |
 
 ## 📍 Location Services
 
