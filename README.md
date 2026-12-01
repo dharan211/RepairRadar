@@ -10,7 +10,7 @@ A full-stack MERN application that helps users make informed decisions about rep
 
 <br/>
 
-![React](https://img.shields.io/badge/React-2026-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-API-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -21,6 +21,32 @@ A full-stack MERN application that helps users make informed decisions about rep
 **[Explore Repository](https://github.com/dharan211/RepairRadar)**
 
 </div>
+
+---
+
+## 📸 Application Preview
+
+Here is a look at the RepairRadar application and its core features.
+
+### 🏠 01. Homepage
+
+<!-- INSERT YOUR HOMEPAGE SCREENSHOT BELOW THIS LINE -->
+
+### 🔍 02. Device Diagnosis
+
+<!-- INSERT YOUR DIAGNOSIS SCREENSHOT BELOW THIS LINE -->
+
+### 📊 03. Repair Score and Results
+
+<!-- INSERT YOUR REPAIR SCORE SCREENSHOT BELOW THIS LINE -->
+
+### 📍 04. Nearby Local Services
+
+<!-- INSERT YOUR LOCAL SERVICES SCREENSHOT BELOW THIS LINE -->
+
+### 🧭 05. Explore Your Options
+
+<!-- INSERT YOUR EXPLORE OPTIONS SCREENSHOT BELOW THIS LINE -->
 
 ---
 
@@ -163,13 +189,13 @@ The score is intended as a decision-support indicator, not a guarantee of repair
        React.js                 Node.js
         Vite                    Express.js
           |                         |
-          |                    REST API
+          |                      REST API
           |                         |
           +------------+------------+
                        |
                     MongoDB
                        |
-             Application Data
+              Application Data
 ```
 
 ### 📁 Folder Structure
@@ -242,7 +268,7 @@ JWT_SECRET=your_secure_secret_key
 CLIENT_URL=http://localhost:5174
 ```
 
-Use your own secure secret and database connection string.
+Use your own secure secret and database connection string. Never commit actual `.env` files or credentials to GitHub.
 
 ### 3. Install Dependencies
 
