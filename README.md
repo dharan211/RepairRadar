@@ -1,99 +1,214 @@
-# RepairRadar — Know Before You Replace
+ <div align="center">
 
-**Make smarter decisions about repairing, reselling, donating, recycling, or replacing your devices.**
+# 🔧 RepairRadar
 
-RepairRadar is a full-stack MERN application designed to help users understand common electronic device problems and make informed decisions about what to do next. Instead of immediately replacing a faulty device, users can explore possible causes, evaluate repair feasibility, and discover alternative options.
+### Know Before You Replace.
+
+**Diagnose smarter. Repair better. Waste less.**
+
+A full-stack MERN application that helps users make informed decisions about repairing, reselling, donating, recycling, or replacing electronic devices.
+
+<br/>
+
+![React](https://img.shields.io/badge/React-2026-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-API-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+<br/>
+
+**[Explore Repository](https://github.com/dharan211/RepairRadar)**
+
+</div>
 
 ---
 
-## Overview
+## 🌍 About RepairRadar
 
-Electronic devices often get replaced when they could potentially be repaired or reused. RepairRadar aims to make that decision easier through a guided diagnosis process and a structured Repair Score.
+Electronic devices are often replaced when repairing or reusing them may still be a practical option.
 
-Users can describe a device problem, review possible causes, assess repair feasibility, and explore suitable next steps through a single platform.
+**RepairRadar** is designed to make that decision easier.
 
-## Key Features
+Users can describe a device issue, receive a guided diagnosis, evaluate repair feasibility through a Repair Score, and explore alternative options — all from one platform.
 
-### 1. Device Diagnosis
-- Guided diagnosis based on reported device symptoms.
-- Identifies possible causes using a transparent symptom-rule engine.
-- Supports optional image uploads alongside diagnosis information.
-- Provides practical recommendations based on the reported issue.
+Our goal is simple:
 
-### 2. Repair Score
-A structured scoring system that helps users evaluate whether repairing a device is worthwhile.
+> Help people make smarter decisions before replacing their electronic devices.
 
-The score considers:
+## ✨ Features
+
+<table>
+<tr>
+<td width="50%">
+
+### 🔍 Smart Device Diagnosis
+
+- Guided symptom-based diagnosis.
+- Possible causes for reported issues.
+- Optional device image uploads.
+- Practical recommendations.
+
+</td>
+<td width="50%">
+
+### 📊 Repair Score
+
+Evaluate repair feasibility using:
+
 - Estimated repair cost.
 - Current device value.
 - Device age.
 - Repair difficulty.
-- Availability of replacement parts.
+- Parts availability.
 
-This helps users compare repair feasibility against other available options.
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-### 3. Explore Your Options
-After diagnosis, users can explore different ways to handle their device:
+### 🧭 Explore Your Options
 
-- **Repair:** Find nearby repair services.
-- **Sell:** Explore local resale options.
-- **Donate:** Discover nearby donation opportunities.
-- **Recycle:** Find relevant recycling locations.
-- **Replace:** Consider replacing the device when repair may not be practical.
+Discover different possibilities:
 
-### 4. Nearby Local Services
-- Location-based discovery of nearby services.
-- Search using browser location or manually entered location details.
-- Supports Repair, Sell, Donate, and Recycle categories.
-- Displays available place details, addresses, distance, contact information, and opening hours.
-- Provides map links for easier navigation.
+- 🔧 Repair
+- 💰 Sell
+- 💚 Donate
+- ♻️ Recycle
+- 📱 Replace
 
-The service directory uses OpenStreetMap Nominatim for geocoding and the Overpass API for nearby place data.
+</td>
+<td width="50%">
 
-### 5. Full-Stack Application
-- React-based frontend.
-- Node.js and Express backend.
-- MongoDB database integration.
-- REST API architecture.
-- Environment-based application configuration.
+### 📍 Nearby Local Services
 
----
+- Location-based discovery.
+- Manual location search.
+- Nearby repair and recycling places.
+- Available addresses and contact details.
+- Map links for navigation.
 
-## Technology Stack
+</td>
+</tr>
+</table>
 
-| Layer | Technologies |
+## ⚙️ How It Works
+
+<div align="center">
+
+**01 — DESCRIBE**
+
+Tell RepairRadar about your device and its problem.
+
+↓
+
+**02 — DIAGNOSE**
+
+Explore possible causes based on reported symptoms.
+
+↓
+
+**03 — EVALUATE**
+
+Understand repair feasibility using the Repair Score.
+
+↓
+
+**04 — EXPLORE**
+
+Compare repair, selling, donation, recycling, and replacement.
+
+↓
+
+**05 — TAKE ACTION**
+
+Find relevant local services and decide what to do next.
+
+</div>
+
+## 🧮 Understanding the Repair Score
+
+RepairRadar uses a structured scoring approach to help users evaluate whether repairing a device is worthwhile.
+
+| Factor | Purpose |
+|---|---|
+| Repair Cost | Estimated expense of fixing the device |
+| Current Value | Approximate present device value |
+| Device Age | How long the device has been used |
+| Repair Difficulty | Complexity of the repair |
+| Parts Availability | Whether replacement parts are accessible |
+
+The score is intended as a decision-support indicator, not a guarantee of repair success.
+
+## 🛠️ Technology Stack
+
+| Component | Technology |
 |---|---|
 | Frontend | React.js, Vite, JavaScript, CSS |
 | Backend | Node.js, Express.js |
 | Database | MongoDB, Mongoose |
-| API | REST API |
-| Authentication | JWT-based authentication |
+| Authentication | JWT |
+| API Architecture | REST APIs |
 | Location Services | OpenStreetMap Nominatim, Overpass API |
-| Development Tools | Git, GitHub, npm |
+| Version Control | Git and GitHub |
 
----
+## 🏗️ Project Architecture
 
-## Application Workflow
+```text
+                  REPAIRRADAR
+                       |
+          +------------+------------+
+          |                         |
+      FRONTEND                  BACKEND
+       React.js                 Node.js
+        Vite                    Express.js
+          |                         |
+          |                    REST API
+          |                         |
+          +------------+------------+
+                       |
+                    MongoDB
+                       |
+             Application Data
+```
 
-1. **Describe the Problem** — Select or provide device information and describe the issue.
-2. **Get a Diagnosis** — Review possible causes based on the reported symptoms.
-3. **Evaluate Repair Feasibility** — Use the Repair Score to understand whether repair is a practical option.
-4. **Explore Alternatives** — Compare repair, resale, donation, recycling, and replacement options.
-5. **Find Nearby Services** — Discover relevant local services using location-based search.
+### 📁 Folder Structure
 
----
+```text
+RepairRadar/
+│
+├── client/
+│   ├── src/
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+│
+├── server/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── services/
+│   ├── uploads/
+│   ├── server.js
+│   └── package.json
+│
+├── .gitignore
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-## Getting Started
+## 🚀 Getting Started
 
-Follow these instructions to run RepairRadar locally.
+Run RepairRadar locally by following these steps.
 
 ### Prerequisites
 
-Make sure you have installed:
-
-- [Node.js](https://nodejs.org/) — Version 18 or later.
-- [MongoDB](https://www.mongodb.com/) — Local MongoDB installation or MongoDB Atlas account.
-- [Git](https://git-scm.com/)
+- Node.js 18 or later
+- MongoDB local instance or MongoDB Atlas
+- Git
 
 ### 1. Clone the Repository
 
@@ -104,19 +219,21 @@ cd RepairRadar
 
 ### 2. Configure Environment Variables
 
-Create your backend environment file by copying the example:
+Copy the example environment file.
 
 **Windows PowerShell:**
+
 ```powershell
 Copy-Item server/.env.example server/.env
 ```
 
 **macOS / Linux:**
+
 ```bash
 cp server/.env.example server/.env
 ```
 
-Update `server/.env` with your configuration:
+Configure `server/.env`:
 
 ```env
 PORT=5001
@@ -125,11 +242,11 @@ JWT_SECRET=your_secure_secret_key
 CLIENT_URL=http://localhost:5174
 ```
 
-Use your own secure JWT secret and database connection string. Never commit actual `.env` files or credentials to GitHub.
+Use your own secure secret and database connection string.
 
 ### 3. Install Dependencies
 
-From the project root:
+Run from the project root:
 
 ```bash
 npm install
@@ -138,63 +255,40 @@ npm run install:all
 
 ### 4. Start MongoDB
 
-Ensure your local MongoDB service is running, or configure the application to use your MongoDB Atlas connection string.
+Make sure your MongoDB service is running or your Atlas connection is configured.
 
-### 5. Run the Application
-
-From the project root:
+### 5. Launch RepairRadar
 
 ```bash
 npm run dev
 ```
 
-The application normally runs at:
+### 🌐 Application URLs
 
-| Service | URL |
+| Service | Address |
 |---|---|
 | Frontend | http://localhost:5174 |
 | Backend | http://localhost:5001 |
 | API Health Check | http://localhost:5001/api/health |
 
----
+## 📍 Location Services
 
-## Project Structure
+RepairRadar integrates public OpenStreetMap services:
 
-```text
-RepairRadar/
-│
-├── client/                 # React frontend
-│   ├── src/                # Application source code
-│   ├── index.html
-│   ├── package.json
-│   └── vite.config.js
-│
-├── server/                 # Express backend
-│   ├── config/              # Database and configuration
-│   ├── controllers/         # Request handling and business logic
-│   ├── middleware/          # Middleware
-│   ├── models/              # MongoDB models
-│   ├── routes/              # API routes
-│   ├── services/            # Service integrations
-│   ├── uploads/             # Uploaded files
-│   ├── server.js
-│   └── package.json
-│
-├── .gitignore
-├── package.json
-├── package-lock.json
-└── README.md
-```
+- **Nominatim** — Converts entered locations into geographical coordinates.
+- **Overpass API** — Retrieves nearby mapped places.
 
----
+Supported categories:
 
-## Administrator Setup
+`Repair` · `Sell` · `Donate` · `Recycle`
 
-To create an administrator account:
+Location permission is optional. Users can also enter a city, neighbourhood, or PIN code manually.
 
-1. Register a normal user account through the application.
-2. Open your MongoDB database.
-3. Update that user's role using the following command:
+OpenStreetMap information may be incomplete or outdated. Users should verify service details before visiting.
+
+## 🔐 Administrator Setup
+
+To promote a registered account to administrator, update its role directly in MongoDB:
 
 ```javascript
 db.users.updateOne(
@@ -203,59 +297,40 @@ db.users.updateOne(
 );
 ```
 
-Administrator role assignment should only be performed through a trusted database operation. It should never be exposed through public registration.
+Administrator privileges should only be assigned through trusted database operations, not public registration.
 
----
+## ⚠️ Implementation Notes
 
-## Technical Notes and Limitations
+- Diagnosis uses a predefined symptom-rule engine and does not guarantee a definitive technical assessment.
+- Uploaded images are stored alongside diagnosis information; the current implementation does not claim computer-vision analysis.
+- Repair Score is based on structured inputs and is intended to support user decisions.
+- Nearby service information depends on public community-maintained OpenStreetMap data.
+- Public geocoding and map-data endpoints may be rate-limited or temporarily unavailable.
 
-- **Diagnosis:** The diagnosis system uses predefined symptom rules to suggest likely causes. Results are indicative and should not be treated as definitive technical assessments.
-- **Image Uploads:** Uploaded images are stored alongside diagnosis information. The current implementation does not claim to perform computer-vision-based image analysis.
-- **Repair Score:** The score is based on structured inputs, including repair cost, device value, age, difficulty, and parts availability.
-- **Location Services:** Nearby discovery relies on public OpenStreetMap services. These services may experience rate limits, incomplete data, or temporary availability issues.
-- **Service Listings:** Place information is community-maintained and may be outdated. Users should verify details and contact services before visiting.
-- **Location Privacy:** Browser location permission is optional. Users can enter a city, neighbourhood, or PIN code instead. The nearby-search feature uses location for the request and does not store it.
+## 🔮 Future Enhancements
 
-OpenStreetMap data attribution should be displayed in the application wherever its data is used.
-
----
-
-## Future Enhancements
-
-Potential improvements include:
-
-- More extensive device and symptom coverage.
-- Enhanced repair-cost estimation.
-- More comprehensive local service listings.
-- Improved service verification and availability information.
+- Expanded device diagnosis coverage.
+- Improved repair-cost estimation.
+- More comprehensive local service discovery.
+- Enhanced service verification.
 - Persistent cloud-based image storage.
 - Email verification and password recovery.
-- Production deployment with monitoring and security improvements.
+- Production deployment and monitoring.
+
+## 🔒 Production Considerations
+
+Before production deployment, configure HTTPS, secure secrets management, managed database hosting, persistent file storage, API rate limiting, backups, and appropriate authentication safeguards.
 
 ---
 
-## Security and Production Considerations
+<div align="center">
 
-Before production deployment, the application should be configured with:
+### 🌱 RepairRadar — Make Every Device Count.
 
-- HTTPS.
-- Secure environment variables and secrets management.
-- A managed MongoDB deployment.
-- Persistent file storage.
-- API rate limiting.
-- Database backups.
-- Email verification and password recovery.
-- Appropriate validation and access controls.
+**Think before you replace. Choose a smarter next step.**
 
----
+<br/>
 
-## Project Information
+[GitHub Repository](https://github.com/dharan211/RepairRadar)
 
-**Project Name:** RepairRadar — Know Before You Replace  
-**Project Type:** Full-Stack MERN Application  
-**Repository:** https://github.com/dharan211/RepairRadar  
-**Purpose:** To encourage informed, sustainable decisions about electronic device repair and reuse.
-
----
-
-*RepairRadar — Make informed choices before replacing your devices.*
+</div>
