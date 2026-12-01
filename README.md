@@ -30,21 +30,36 @@ Here is a look at the RepairRadar application and its core features.
 
 ### 🏠 01. Homepage
 
+<img width="1895" height="967" alt="homepage" src="https://github.com/user-attachments/assets/00cff873-6eb9-43b1-83f2-d572db704525" />
+
+
 <!-- INSERT YOUR HOMEPAGE SCREENSHOT BELOW THIS LINE -->
 
 ### 🔍 02. Device Diagnosis
+
+<img width="1890" height="952" alt="diagnosis" src="https://github.com/user-attachments/assets/d515a3d0-575c-4d97-8866-5a05c359ef6a" />
+
 
 <!-- INSERT YOUR DIAGNOSIS SCREENSHOT BELOW THIS LINE -->
 
 ### 📊 03. Repair Score and Results
 
+<img width="1885" height="962" alt="repair-score" src="https://github.com/user-attachments/assets/f7451076-c4e5-4d05-882c-d71f2a825b19" />
+
+
 <!-- INSERT YOUR REPAIR SCORE SCREENSHOT BELOW THIS LINE -->
 
 ### 📍 04. Nearby Local Services
 
+<img width="1886" height="960" alt="local-services" src="https://github.com/user-attachments/assets/8b7ae2b3-642a-428b-b448-318ca15ce716" />
+
+
 <!-- INSERT YOUR LOCAL SERVICES SCREENSHOT BELOW THIS LINE -->
 
 ### 🧭 05. Explore Your Options
+
+<img width="1897" height="897" alt="explore-options" src="https://github.com/user-attachments/assets/0f25416c-c3af-4d07-8b72-75baf70b59a7" />
+
 
 <!-- INSERT YOUR EXPLORE OPTIONS SCREENSHOT BELOW THIS LINE -->
 
